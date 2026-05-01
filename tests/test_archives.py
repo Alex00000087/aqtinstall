@@ -121,7 +121,7 @@ def test_qt_archives_modules(monkeypatch, arch, requested_module_names, has_none
         return {}
 
     def verify_qt_package_stride(pkgs: Iterable[QtPackage], expect: Dict[str, str]):
-        # https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5140/
+        # https://mirror.yandex.ru/mirrors/qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5140/
         # qt.qt5.5140.qtcharts.win32_mingw73/5.14.0-0-202108190846qtcharts-windows-win32_mingw73.7z
 
         url_begin = "online/qtsdkrepository/windows_x86/desktop/qt5_5140"
@@ -561,7 +561,7 @@ def test_parse_updates(in_file: str, expect_out_file: str):
     [
         (
             "qt.qt6.620.qt5compat.android_armv7",
-            "https://download.qt.io/online/qtsdkrepository/windows_x86/android/",
+            "https://mirror.yandex.ru/mirrors/qt.io/online/qtsdkrepository/windows_x86/android/",
             "windows-620-android-armv7-update.xml",
             "windows-desktop-tools-qtcreator-updates.xml",
             "qt.tools.qtcreator",

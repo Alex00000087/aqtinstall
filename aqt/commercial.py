@@ -223,7 +223,7 @@ class CommercialInstaller:
         password: Optional[str] = None,
         output_dir: Optional[str] = None,
         logger: Optional[Logger] = None,
-        base_url: str = "https://download.qt.io",
+        base_url: str = "https://mirror.yandex.ru/mirrors/qt.io",
         override: Optional[List[str]] = None,
         modules: Optional[List[str]] = None,
         no_unattended: bool = False,

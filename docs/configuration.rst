@@ -17,7 +17,7 @@ A file is like as follows:
 
     [aqt]
     concurrency: 4
-    baseurl: https://download.qt.io
+    baseurl: https://mirror.yandex.ru/mirrors/qt.io
     7zcmd: 7z
     print_stacktrace_on_error: False
     always_keep_archives: False
@@ -36,7 +36,7 @@ A file is like as follows:
 
     [mirrors]
     trusted_mirrors:
-        https://download.qt.io
+        https://mirror.yandex.ru/mirrors/qt.io
     blacklist:
         http://mirrors.ustc.edu.cn
         http://mirrors.tuna.tsinghua.edu.cn

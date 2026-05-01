@@ -245,7 +245,7 @@ steps:
       Write-Host '##vso[task.setvariable variable=VSVER]2022'
     }
     cd $(WIN_QT_BINDIR)
-    $jomurl = 'https://download.qt.io/official_releases/jom/' + $env:JOM
+    $jomurl = 'https://mirror.yandex.ru/mirrors/qt.io/official_releases/jom/' + $env:JOM
     Invoke-WebRequest -Uri $jomurl -OutFile $env:JOM
     if ((Get-FileHash $env:JOM -Algorithm MD5).Hash -ne $env:MD5) {
       Write-Host "##vso[task.logissue type=error]Invalid MD5 hash for a downloaded $env:JOM ... aborting" 

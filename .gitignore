@@ -21,3 +21,4 @@ qtaccount.ini
 .run/
 .python-version
 .env
+uv.lock

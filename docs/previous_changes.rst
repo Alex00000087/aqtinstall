@@ -381,7 +381,7 @@ Added
 Added
 -----
 
-* Automatically fallback to mirror site when main https://download.qt.io down.(#194, #196)
+* Automatically fallback to mirror site when main https://mirror.yandex.ru/mirrors/qt.io down.(#194, #196)
 
 
 `v0.10.1`_ (11, Dec. 2020)
@@ -620,7 +620,7 @@ Changed
 Fixed
 -----
 
-* Work around for https://download.qt.io/ returns wrong metalink xml data.(#105, #106)
+* Work around for https://mirror.yandex.ru/mirrors/qt.io/ returns wrong metalink xml data.(#105, #106)
 
 
 `v0.8a1`_ (28, Feb., 2020)

@@ -286,7 +286,7 @@ class Updates:
 
 class QtArchives:
     """Download and hold Qt archive packages list.
-    It access to download.qt.io site and get Update.xml file.
+    It access to mirror.yandex.ru/mirrors/qt.io site and get Update.xml file.
     It parse XML file and store metadata into list of QtPackage object.
     """
 

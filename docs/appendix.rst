@@ -44,7 +44,7 @@ Got broken mirror
 -----------------
 
 When you got connection error with specific mirror site, when administrator of the mirror failed to configure the site,
-or the site policy limit the access in specific IP range, but you are not in it in any reason, but https://download.qt.io/
+or the site policy limit the access in specific IP range, but you are not in it in any reason, but https://mirror.yandex.ru/mirrors/qt.io/
 mother site redirect you there.
 
 Please check :ref:`configuration-ref` section how to specify a blacklist of proxy site.

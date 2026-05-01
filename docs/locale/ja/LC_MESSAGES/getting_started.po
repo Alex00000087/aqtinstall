@@ -22,12 +22,12 @@ msgstr "スタートアップガイド"
 #: ../../getting_started.rst:6
 msgid ""
 "``aqt`` is a tool that can be used to install Qt, modules, tools related "
-"to Qt, source, docs, and examples, available at https://download.qt.io/. "
+"to Qt, source, docs, and examples, available at https://mirror.yandex.ru/mirrors/qt.io/. "
 "Before running ``aqt``, you will need to tell ``aqt`` exactly what you "
 "want it to install. This section of the documentation is meant to walk "
 "you through the process of finding out what packages are available to "
 "``aqt``, so you can tell ``aqt`` what you want to install."
-msgstr "``aqt`` は、Qt、モジュール、Qtに関連するツール、ソース、ドキュメント、サンプルなどをインストールするためのツールで、https://download.qt.io/ から入手できます。``aqt`` を実行する前に、何をインストールしたいのかを正確に ``aqt`` に指示する必要があります。このセクションでは、どのようなパッケージが ``aqt`` に用意されているのかを調べ、何をインストールしたいのかを ``aqt`` に指示できるようにするための手順を説明します。"
+msgstr "``aqt`` は、Qt、モジュール、Qtに関連するツール、ソース、ドキュメント、サンプルなどをインストールするためのツールで、https://mirror.yandex.ru/mirrors/qt.io/ から入手できます。``aqt`` を実行する前に、何をインストールしたいのかを正確に ``aqt`` に指示する必要があります。このセクションでは、どのようなパッケージが ``aqt`` に用意されているのかを調べ、何をインストールしたいのかを ``aqt`` に指示できるようにするための手順を説明します。"
 
 #: ../../getting_started.rst:13
 msgid ""
@@ -96,11 +96,11 @@ msgstr "バージョン番号がソートされ、マイナーバージョン番
 #: ../../getting_started.rst:62
 msgid ""
 "Because the :ref:`aqt list-qt <list-qt command>` command directly queries"
-" the Qt downloads repository at https://download.qt.io/, the results of "
+" the Qt downloads repository at https://mirror.yandex.ru/mirrors/qt.io/, the results of "
 "this command will always be accurate. The `Available Qt versions`_ wiki "
 "page was last modified at some point in the past, so it may or may not be"
 " up to date."
-msgstr ":ref:`aqt list-qt <list-qt command>` コマンドは https://download.qt.io/ にあるQtダウンロードリポジトリに直接問い合わせますので、このコマンドの結果は常に正確になります。`Available Qt versions`_ wikiページは過去のある時点での更新ですので、最新であるかどうかは保障されません。"
+msgstr ":ref:`aqt list-qt <list-qt command>` コマンドは https://mirror.yandex.ru/mirrors/qt.io/ にあるQtダウンロードリポジトリに直接問い合わせますので、このコマンドの結果は常に正確になります。`Available Qt versions`_ wikiページは過去のある時点での更新ですので、最新であるかどうかは保障されません。"
 
 #: ../../getting_started.rst:69
 msgid ""

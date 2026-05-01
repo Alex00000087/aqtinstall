@@ -122,9 +122,9 @@ def test_cli_check_mirror():
     cli = Cli()
     cli._setup_settings()
     assert cli._check_mirror(None)
-    arg = ["install-qt", "linux", "desktop", "5.11.3", "-b", "https://download.qt.io/"]
+    arg = ["install-qt", "linux", "desktop", "5.11.3", "-b", "https://mirror.yandex.ru/mirrors/qt.io/"]
     args = cli.parser.parse_args(arg)
-    assert args.base == "https://download.qt.io/"
+    assert args.base == "https://mirror.yandex.ru/mirrors/qt.io/"
     assert cli._check_mirror(args.base)
 
 

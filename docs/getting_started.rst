@@ -4,7 +4,7 @@ Getting Started
 ===============
 
 ``aqt`` is a tool that can be used to install Qt, modules, tools related to Qt,
-source, docs, and examples, available at https://download.qt.io/.
+source, docs, and examples, available at https://mirror.yandex.ru/mirrors/qt.io/.
 Before running ``aqt``, you will need to tell ``aqt`` exactly what you want it
 to install. This section of the documentation is meant to walk you through the
 process of finding out what packages are available to ``aqt``, so you can tell
@@ -75,7 +75,7 @@ and separated by a single space-character. The output of all of the
 that consume the output of :ref:`aqt list-qt <list-qt command>`.
 
 Because the :ref:`aqt list-qt <list-qt command>` command directly queries the Qt downloads repository
-at https://download.qt.io/, the results of this command will always be accurate.
+at https://mirror.yandex.ru/mirrors/qt.io/, the results of this command will always be accurate.
 The `Available Qt versions`_ wiki page was last modified at some point in the past,
 so it may or may not be up to date.
 

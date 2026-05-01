@@ -956,7 +956,7 @@ msgstr ""
 
 #: ../../changes.rst:219
 msgid ""
-"Automatically fallback to mirror site when main https://download.qt.io "
+"Automatically fallback to mirror site when main https://mirror.yandex.ru/mirrors/qt.io "
 "down.(#194, #196)"
 msgstr ""
 
@@ -1237,7 +1237,7 @@ msgstr ""
 
 #: ../../changes.rst:458
 msgid ""
-"Work around for http://download.qt.io/ returns wrong metalink xml "
+"Work around for http://mirror.yandex.ru/mirrors/qt.io/ returns wrong metalink xml "
 "data.(#105, #106)"
 msgstr ""
 

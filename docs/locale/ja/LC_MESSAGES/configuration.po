@@ -256,6 +256,6 @@ msgstr "fallbacks:"
 msgid ""
 "It is a list of URL where is a good for access. When mirror site cause an"
 " error, aqt use fallbacks when possible. You can find a list of mirrors "
-"at: https://download.qt.io/static/mirrorlist/"
-msgstr "アクセスに適したURLの一覧です。ミラーサイトでエラーが発生した場合は、可能な場合はフォールバックを使用してください。ミラーの一覧は次の場所で確認できます: https://download.qt.io/static/mirrorlist/"
+"at: https://mirror.yandex.ru/mirrors/qt.io/static/mirrorlist/"
+msgstr "アクセスに適したURLの一覧です。ミラーサイトでエラーが発生した場合は、可能な場合はフォールバックを使用してください。ミラーの一覧は次の場所で確認できます: https://mirror.yandex.ru/mirrors/qt.io/static/mirrorlist/"
 

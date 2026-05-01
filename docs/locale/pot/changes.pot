@@ -1019,7 +1019,7 @@ msgid "`v0.11.0`_ (21, Jan. 2021)"
 msgstr ""
 
 #: ../../changes.rst:219
-msgid "Automatically fallback to mirror site when main https://download.qt.io down.(#194, #196)"
+msgid "Automatically fallback to mirror site when main https://mirror.yandex.ru/mirrors/qt.io down.(#194, #196)"
 msgstr ""
 
 #: ../../changes.rst:223
@@ -1275,7 +1275,7 @@ msgid "Improve error messages when command argument is wrong."
 msgstr ""
 
 #: ../../changes.rst:458
-msgid "Work around for http://download.qt.io/ returns wrong metalink xml data.(#105, #106)"
+msgid "Work around for http://mirror.yandex.ru/mirrors/qt.io/ returns wrong metalink xml data.(#105, #106)"
 msgstr ""
 
 #: ../../changes.rst:462

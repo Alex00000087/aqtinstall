@@ -597,7 +597,7 @@ class SettingsClass:
 
     @property
     def baseurl(self):
-        return self.config.get("aqt", "baseurl", fallback="https://download.qt.io")
+        return self.config.get("aqt", "baseurl", fallback="https://mirror.yandex.ru/mirrors/qt.io")
 
     @property
     def connection_timeout(self):

@@ -1153,7 +1153,7 @@ def test_show_list_bad_connection_for_checksum(monkeypatch, capsys, exception_cl
 
     assert (
         err == "ERROR   : Failed to download checksum for the file 'Updates.xml' from mirrors "
-        "'['https://download.qt.io']\n"
+        "'['https://mirror.yandex.ru/mirrors/qt.io']\n"
         "==============================Suggested follow-up:==============================\n"
         "* Check your internet connection\n"
         "* Consider modifying `requests.max_retries_to_retrieve_hash` in settings.ini\n"

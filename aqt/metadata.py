@@ -184,7 +184,7 @@ def get_semantic_version(qt_ver: str, is_preview: bool) -> Optional[Version]:
     If the version is 3 digits, then major, minor, and patch each get 1 digit.
     If the version is 4 or more digits, then major gets 1 digit, minor gets 2 digits
     and patch gets all the rest.
-    As of May 2021, the version strings at https://download.qt.io/online/qtsdkrepository
+    As of May 2021, the version strings at https://mirror.yandex.ru/mirrors/qt.io/online/qtsdkrepository
     conform to this pattern; they are not guaranteed to do so in the future.
     As of December 2024, it can handle version strings like 6_7_3 as well.
     """
@@ -457,7 +457,7 @@ class ModuleData(TableMetadata):
 
 class QtRepoProperty:
     """
-    Describes properties of the Qt repository at https://download.qt.io/online/qtsdkrepository.
+    Describes properties of the Qt repository at https://mirror.yandex.ru/mirrors/qt.io/online/qtsdkrepository.
     Intended to help decouple the logic of aqt from specific properties of the Qt repository.
     """
 
